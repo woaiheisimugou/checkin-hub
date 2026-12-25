@@ -25,7 +25,7 @@ jobs:
       - name: Run check-in
         env:
           A2X_COOKIE: ${{ secrets.A2X_COOKIE }}
-        run: python checkin.py
+        run: python checkin_1a2x.py
 
       - name: Notify on failure
         if: failure()
