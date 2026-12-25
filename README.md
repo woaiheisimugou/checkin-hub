@@ -28,3 +28,6 @@
 - Cookie 存于 Secrets，不要写进代码。
 - Cookie 失效后重新抓取并更新对应 Secret。
 - 仓库公开时 Secret 依然安全，但代码和日志会公开，注意不要误提交敏感信息。
+
+---
+> 1A2X 签到脚本参考自 [ZhaoSENS/1a2x-checkin](https://github.com/ZhaoSENS/1a2x-checkin)
