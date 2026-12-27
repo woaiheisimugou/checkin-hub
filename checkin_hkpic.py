@@ -93,6 +93,7 @@ def main():
         return 0
     else:
         log("页面未命中已签或未签特征，站点可能改版或 Cookie 失效")
+        log("HTML片段：" + re.sub(r"\s+", " ", html[:500]))
         return 7
 
     # 4. 提交签到
