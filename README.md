@@ -7,7 +7,7 @@
 | 平台 | 脚本 | Workflow | Secret | 频率 (北京时间) |
 |---|---|---|---|---|
 | 1A2X 社区 | `checkin_1a2x.py` | `.github/workflows/checkin-1a2x.yml` | `A2X_COOKIE` | 每天 08:05 / 20:05 |
-| HKPIC 论坛 | `checkin_hkpic.py` | `.github/workflows/checkin-hkpic.yml` | `HKPIC_COOKIE` | 每天 08:15 / 20:15 |
+| HKPIC 论坛 | `checkin_hkpic.py` | `.github/workflows/checkin-hkpic.yml` | `HKPIC_COOKIE` | 每天 12:00 / 21:00 |
 
 ## 新增平台约定
 
