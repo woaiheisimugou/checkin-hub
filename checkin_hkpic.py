@@ -85,14 +85,12 @@ def main():
         return 5
     formhash = m.group(1)
 
-    # 3. 如果已经签到过（补上繁体）
-    if ("今日已经签到" in html or "已經簽到" in html or
-        "今日已签到" in html or "今日已簽到" in html or
-        "已经签到过了" in html or "已經簽到過了" in html or
-        "您今日已經簽到" in html):
+    # 3. 如果已经签到过
+    if "【今天未签到】" in html:
+        pass
+    elif "今日已经签到" in html or "今日已簽到" in html or "已經簽到過了" in html:
         log("今日已签到，无需重复操作")
         return 0
-
     # 4. 提交签到
     data = {
         "formhash": formhash,
