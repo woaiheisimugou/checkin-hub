@@ -93,7 +93,8 @@ def main():
         return 0
     else:
         log("页面未命中已签或未签特征，站点可能改版或 Cookie 失效")
-        log("HTML片段：" + re.sub(r"\s+", " ", html[:500]))
+        idx = html.find("心情") if "心情" in html else html.find("您今天已經")
+        log("HTML片段：" + re.sub(r"\s+", " ", html[max(0, idx-100):idx+300] if idx != -1 else html[:2000]))
         return 7
 
     # 4. 提交签到
