@@ -86,15 +86,15 @@ def main():
     formhash = m.group(1)
 
     # 3. 状态判断（未签优先）
-    if "請選擇您此刻的心情" in html:
+    if "請選擇您此刻的" in html:
         pass  # 未签到，继续提交
     elif "您今天已經簽到過了" in html:
         log("今日已签到，无需重复操作")
         return 0
     else:
         log("页面未命中已签或未签特征，站点可能改版或 Cookie 失效")
-        idx = html.find("心情") if "心情" in html else html.find("您今天已經")
-        log("HTML片段：" + re.sub(r"\s+", " ", html[max(0, idx-100):idx+300] if idx != -1 else html[:2000]))
+        
+        
         return 7
 
     # 4. 提交签到
